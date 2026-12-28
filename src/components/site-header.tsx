@@ -25,7 +25,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
           </Link>
         )}
 
-        <nav className="hidden items-center gap-7 text-sm text-muted-foreground md:flex">
+        <nav className="hidden items-center gap-4 text-sm text-muted-foreground lg:flex xl:gap-7">
           {NAV_ITEMS.map((item) =>
             "to" in item ? (
               <Link
@@ -64,7 +64,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
             aria-expanded={open}
             aria-controls="menu-movil"
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
-            className="grid h-10 w-10 place-items-center rounded-full border border-border text-foreground transition-colors hover:bg-secondary md:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full border border-border text-foreground transition-colors hover:bg-secondary lg:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -72,7 +72,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
       </div>
 
       {open && (
-        <div id="menu-movil" className="border-t border-border/60 bg-background md:hidden">
+        <div id="menu-movil" className="border-t border-border/60 bg-background lg:hidden">
           <nav className="container-aj flex flex-col py-2">
             {NAV_ITEMS.map((item) =>
               "to" in item ? (
