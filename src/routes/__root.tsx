@@ -71,33 +71,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AJ Consultoría | Seguros con claridad y acompañamiento humano" },
+      { title: "Seguros Ale y Joel | Seguros con claridad y acompañamiento humano" },
       {
         name: "description",
         content:
-          "AJ Consultoría acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
+          "Seguros Ale y Joel acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
       },
       {
         name: "keywords",
         content:
-          "seguros en Mérida, gastos médicos mayores, seguro de retiro, seguro de vida, seguro de auto, consultoría de seguros, AJ Consultoría, Ale Valencia, Joel Rodríguez",
+          "seguros en Mérida, gastos médicos mayores, seguro de retiro, seguro de vida, seguro de auto, consultoría de seguros, Seguros Ale y Joel, Ale Valencia, Joel Rodríguez",
       },
-      { name: "author", content: "AJ Consultoría" },
-      { property: "og:title", content: "AJ Consultoría | Seguros con claridad y acompañamiento humano" },
+      { name: "author", content: "Seguros Ale y Joel" },
+      { property: "og:title", content: "Seguros Ale y Joel | Seguros con claridad y acompañamiento humano" },
       {
         property: "og:description",
         content:
-          "AJ Consultoría acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
+          "Seguros Ale y Joel acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "AJ Consultoría" },
+      { property: "og:site_name", content: "Seguros Ale y Joel" },
       { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "AJ Consultoría | Seguros con claridad y acompañamiento humano" },
+      { name: "twitter:title", content: "Seguros Ale y Joel | Seguros con claridad y acompañamiento humano" },
       {
         name: "twitter:description",
         content:
-          "AJ Consultoría acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
+          "Seguros Ale y Joel acompaña a personas, familias y empresas a elegir seguros con claridad, escucha y trato humano. Gastos médicos, retiro, vida, auto y empresarial.",
       },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f80f37f7-338b-44aa-9db4-cb3c2771d79c" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f80f37f7-338b-44aa-9db4-cb3c2771d79c" },

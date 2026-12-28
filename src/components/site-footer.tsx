@@ -9,7 +9,7 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
       <div className="container-aj flex flex-col items-center justify-between gap-3 text-center text-xs text-muted-foreground sm:flex-row sm:text-left">
         <div className="space-y-1">
           <p>
-            © {new Date().getFullYear()} AJ Consultoría. Seguros con claridad, escucha y
+            © {new Date().getFullYear()} Seguros Ale y Joel. Seguros con claridad, escucha y
             acompañamiento humano.
           </p>
           <p>Seguros Ale y Joel es un nombre comercial de Joel David Rodriguez Dzib.</p>

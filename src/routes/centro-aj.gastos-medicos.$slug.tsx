@@ -64,7 +64,7 @@ export const Route = createFileRoute("/centro-aj/gastos-medicos/$slug")({
             headline: loaderData.titulo,
             description: loaderData.resumen,
             mainEntityOfPage: url,
-            publisher: { "@type": "Organization", name: "AJ Consultoría" },
+            publisher: { "@type": "Organization", name: "Seguros Ale y Joel" },
           }),
         },
       ],

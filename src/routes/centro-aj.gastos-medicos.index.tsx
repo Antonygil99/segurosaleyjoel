@@ -29,7 +29,7 @@ export const Route = createFileRoute("/centro-aj/gastos-medicos/")({
       {
         property: "og:description",
         content:
-          "Series de video en orden para entender tu protección médica antes de contratar, con AJ Consultoría.",
+          "Series de video en orden para entender tu protección médica antes de contratar, con Seguros Ale y Joel.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE}/centro-aj/gastos-medicos` },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/centro-aj/gastos-medicos/")({
       { name: "twitter:title", content: "Gastos Médicos | Ruta de aprendizaje del Centro AJ" },
       {
         name: "twitter:description",
-        content: "Series de video para entender tu protección médica, de AJ Consultoría.",
+        content: "Series de video para entender tu protección médica, de Seguros Ale y Joel.",
       },
     ],
     links: [{ rel: "canonical", href: `${SITE}/centro-aj/gastos-medicos` }],
@@ -186,7 +186,7 @@ function GastosMedicosRuta() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={WA_PRIMARY} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 <MessageCircle className="h-4 w-4" />
-                Hablar con AJ Consultoría
+                Hablar con Seguros Ale y Joel
               </a>
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="btn-outline">
                 <CalendarDays className="h-4 w-4" />

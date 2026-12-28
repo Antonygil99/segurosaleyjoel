@@ -172,14 +172,14 @@ function Landing() {
           <div className="container-aj grid gap-10 py-12 md:grid-cols-2 md:items-center md:gap-12 md:py-24">
 
             <div>
-              <span className="eyebrow">AJ Consultoría</span>
+              <span className="eyebrow">Seguros Ale y Joel</span>
               <h1 className="mt-4 text-[2rem] leading-[1.08] sm:text-5xl md:text-6xl">
                 Seguros para decidir con{" "}
                 <span className="text-primary italic">claridad</span>,
                 <br className="hidden sm:block" /> no desde el miedo.
               </h1>
               <p className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
-                En AJ Consultoría primero te escuchamos. Después buscamos contigo la protección
+                En Seguros Ale y Joel primero te escuchamos. Después buscamos contigo la protección
                 que tenga sentido para tu vida, tu familia, tu salud, tu patrimonio y tu futuro.
               </p>
               <p className="mt-4 max-w-xl text-sm text-muted-foreground sm:text-base">
@@ -189,7 +189,7 @@ function Landing() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href={WA_PRIMARY} target="_blank" rel="noopener noreferrer" className="btn-primary">
                   <MessageCircle className="h-4 w-4" />
-                  Hablar con AJ Consultoría
+                  Hablar con Seguros Ale y Joel
                 </a>
                 <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="btn-outline">
                   <CalendarDays className="h-4 w-4" />
@@ -201,7 +201,7 @@ function Landing() {
               <div className="relative overflow-hidden rounded-3xl border border-border shadow-[0_30px_80px_-40px_oklch(0.3_0.05_300/0.35)]">
                 <img
                   src={heroImg}
-                  alt="Ale y Joel conversando en un espacio cálido de AJ Consultoría"
+                  alt="Ale y Joel conversando en un espacio cálido de Seguros Ale y Joel"
                   width={1600}
                   height={1200}
                   className="h-full w-full object-cover"
@@ -226,7 +226,7 @@ function Landing() {
           <div className="container-aj grid gap-14 md:grid-cols-[1fr_1.2fr] md:items-start">
             <div>
               <span className="eyebrow">Quiénes somos</span>
-              <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl">Somos AJ Consultoría</h2>
+              <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl">Somos Seguros Ale y Joel</h2>
             </div>
             <div className="space-y-5 text-base text-muted-foreground sm:text-lg">
               <p>No nacimos para vender seguros.</p>
@@ -574,7 +574,7 @@ function Landing() {
                 Acompañamos desde la vida real
               </h2>
               <div className="mt-6 space-y-4 text-base text-muted-foreground sm:text-lg">
-                <p>AJ Consultoría no existe sólo detrás de un escritorio.</p>
+                <p>Seguros Ale y Joel no existe sólo detrás de un escritorio.</p>
                 <p>
                   Estamos presentes en conversaciones, familias, proyectos, comunidades y
                   decisiones importantes. Creemos que la confianza se construye estando cerca,
@@ -685,7 +685,7 @@ function Landing() {
                   className="inline-flex items-center gap-2 rounded-full bg-background px-6 py-3 text-sm font-medium text-foreground transition-transform hover:-translate-y-0.5"
                 >
                   <MessageCircle className="h-4 w-4" />
-                  Hablar con AJ Consultoría
+                  Hablar con Seguros Ale y Joel
                 </a>
                 <a
                   href={WA_AGENDA}
@@ -712,7 +712,7 @@ function Landing() {
                 </a>
               </div>
               <div className="mt-12 border-t border-primary-foreground/20 pt-8">
-                <p className="font-display text-2xl">AJ Consultoría</p>
+                <p className="font-display text-2xl">Seguros Ale y Joel</p>
                 <p className="mt-1 text-primary-foreground/80">
                   Protección con claridad, escucha y acompañamiento humano.
                 </p>

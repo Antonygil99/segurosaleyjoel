@@ -39,7 +39,7 @@ const calcular = createServerFn({ method: "POST" })
 export const Route = createFileRoute("/metlife/cotizador")({
   head: () => ({
     meta: [
-      { title: "Cotizador MetLife | AJ Consultoría" },
+      { title: "Cotizador MetLife | Seguros Ale y Joel" },
       { name: "description", content: "Cotiza los planes de Vida tradicional de MetLife." },
     ],
   }),

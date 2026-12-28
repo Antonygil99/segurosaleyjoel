@@ -14,7 +14,7 @@ export const Route = createFileRoute("/centro-aj/glosario")({
       {
         name: "description",
         content:
-          "Glosario transversal del Centro AJ: prima, cobertura, deducible, coaseguro y más, explicados en lenguaje cotidiano por AJ Consultoría.",
+          "Glosario transversal del Centro AJ: prima, cobertura, deducible, coaseguro y más, explicados en lenguaje cotidiano por Seguros Ale y Joel.",
       },
       { property: "og:title", content: "Glosario AJ | Las palabras de los seguros en simple" },
       {

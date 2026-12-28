@@ -88,13 +88,13 @@ export function GuiaShell({
 
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex w-full max-w-5xl flex-col gap-3 px-5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>💜 Ale te explica · Una serie de guías educativas de AJ Consultoría.</p>
+          <p>💜 Ale te explica · Una serie de guías educativas de Seguros Ale y Joel.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/ale-te-explica" className="hover:text-foreground">
               Todas las guías
             </Link>
             <Link to="/" className="hover:text-foreground">
-              AJ Consultoría
+              Seguros Ale y Joel
             </Link>
           </div>
         </div>

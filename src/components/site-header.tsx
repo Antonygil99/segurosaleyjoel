@@ -119,7 +119,7 @@ function Logo() {
       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-primary font-display text-sm text-primary-foreground">
         AJ
       </span>
-      <span className="truncate font-display text-lg">AJ Consultoría</span>
+      <span className="truncate font-display text-lg">Seguros Ale y Joel</span>
     </>
   );
 }

@@ -29,7 +29,7 @@ export const Route = createFileRoute("/centro-aj/")({
       {
         property: "og:description",
         content:
-          "Rutas de aprendizaje por tipo de seguro, en lenguaje simple. Aprende antes de decidir, con el acompañamiento de AJ Consultoría.",
+          "Rutas de aprendizaje por tipo de seguro, en lenguaje simple. Aprende antes de decidir, con el acompañamiento de Seguros Ale y Joel.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE}/centro-aj` },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/centro-aj/")({
       { name: "twitter:title", content: "Centro AJ | Aprende sobre seguros por tipo de protección" },
       {
         name: "twitter:description",
-        content: "Rutas de aprendizaje por tipo de seguro, de AJ Consultoría.",
+        content: "Rutas de aprendizaje por tipo de seguro, de Seguros Ale y Joel.",
       },
     ],
     links: [{ rel: "canonical", href: `${SITE}/centro-aj` }],
@@ -181,7 +181,7 @@ function CentroIndex() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={WA_PRIMARY} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 <MessageCircle className="h-4 w-4" />
-                Hablar con AJ Consultoría
+                Hablar con Seguros Ale y Joel
               </a>
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="btn-outline">
                 <CalendarDays className="h-4 w-4" />
